@@ -1,0 +1,8 @@
+<header class="barra">
+    <h1>SISGETIBAR</h1>
+    <nav>
+        <a href="${pageContext.request.contextPath}/index.html">Inicio</a>
+        <a href="${pageContext.request.contextPath}/productos">Productos</a>
+        <a href="${pageContext.request.contextPath}/productos?accion=nuevo">Nuevo producto</a>
+    </nav>
+</header>

@@ -1,0 +1,13 @@
+<%-- Pie de página: demuestra scriptlet, declaración y expresión JSP --%>
+<%!
+    private String anioActual() {
+        return String.valueOf(java.time.Year.now().getValue());
+    }
+%>
+<%
+    String servidor = application.getServerInfo();
+%>
+<footer class="pie">
+    SISGETIBAR &copy; <%= anioActual() %> - SENA Análisis y Desarrollo de Software
+    &middot; <small><%= servidor %></small>
+</footer>

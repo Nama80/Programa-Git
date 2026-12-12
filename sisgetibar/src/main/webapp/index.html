@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SISGETIBAR - Gestión de tienda de barrio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="barra"><h1>SISGETIBAR</h1></header>
+<main>
+    <h2>Sistema de Gestión de Tienda de Barrio</h2>
+    <p>Módulo de inventario: consulta, registro, edición y eliminación de productos.</p>
+
+    <!-- Formulario HTML con método GET: el parámetro q viaja en la URL -->
+    <form action="productos" method="get" class="busqueda">
+        <input type="text" name="q" placeholder="Buscar producto por nombre o código">
+        <button type="submit">Buscar</button>
+    </form>
+
+    <p>
+        <a class="boton" href="productos">Ver todos los productos</a>
+        <a class="boton secundario" href="productos?accion=nuevo">Registrar producto</a>
+    </p>
+</main>
+<footer class="pie">SISGETIBAR - SENA Análisis y Desarrollo de Software</footer>
+</body>
+</html>
