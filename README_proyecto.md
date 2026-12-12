@@ -16,3 +16,4 @@ SISGETIBAR_GA7/
 5. **Ejecutar:** clic derecho en el proyecto → Run. Abre http://localhost:8080/sisgetibar/
 
 Requisitos: JDK 11 o superior, NetBeans, Tomcat 9, MySQL 8.0.16 o superior.
+Autora: Nancy Muñoz - SENA, Análisis y Desarrollo de Software
